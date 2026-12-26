@@ -6,6 +6,12 @@ All notable changes to `tilttek/rpg-data-srd-5.2` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-26
+
+### Security
+
+- Requires `tilttek/rpg-systems` 0.2.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.0-alpha - 2026-12-08
 
 ### Added
